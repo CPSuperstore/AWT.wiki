@@ -16,3 +16,5 @@ The syntax for arguments is as follows:
 | `command` | The literal text to put at this position |
 | `<argument>` | A mandatory argument |
 | `[argument=default]` | An optional argument followed by the value which is used if the argument is not specified |
+
+Surround the name of any variable in the memory heap with `${` and `}` to replace it with the value of the variable.
