@@ -9,3 +9,4 @@ To reference a block contained within the imported module, simply issue the comm
 ### Example Code
 The following AWT examples show this command in action:
 - [importTest.awt](https://github.com/CPSuperstore/AWT/blob/master/examples/importTest.awt)
+- [importTest.awh](https://github.com/CPSuperstore/AWT/blob/master/examples/importTest.awh)
